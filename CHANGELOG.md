@@ -1,3 +1,9 @@
+## [1.0.50](https://github.com/disafronov/ansible_project-template/compare/v1.0.49...v1.0.50) (2026-12-07)
+
+### Code Refactoring
+
+* sync from disafronov/semantic-basic-template v4.0.5 ([1eff869](https://github.com/disafronov/ansible_project-template/commit/1eff8699fdcb09ecbf3f8627ae9d50f87515b482))
+
 ## [1.0.49](https://github.com/disafronov/ansible_project-template/compare/v1.0.48...v1.0.49) (2026-11-23)
 
 ### Code Refactoring
