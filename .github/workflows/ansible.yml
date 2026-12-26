@@ -2,7 +2,7 @@ name: Ansible
 
 "on":
   pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
     branches: [main]
     paths:
       - "inventory/**/*"
@@ -10,6 +10,10 @@ name: Ansible
     branches: [main]
     paths:
       - "inventory/**/*"
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('ansible-pr-{0}', github.event.pull_request.number) || format('ansible-run-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
